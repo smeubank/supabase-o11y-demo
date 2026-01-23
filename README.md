@@ -106,11 +106,6 @@ You only need to configure **two** environment variables in your hosting provide
 - Add the two env vars in **Project Settings → Environment Variables**
 - Deploy
 
-### Netlify
-- Create a new site from this repo
-- Add the two env vars in **Site configuration → Environment variables**
-- Deploy (Netlify will detect Next.js)
-
 ## Grafana dashboard files
 
 The dashboards live next to this app:
