@@ -65,6 +65,12 @@ to anon
 with check (true);
 ```
 
+## Metrics API scrape setup
+
+This app is just a traffic generator. For how to configure a scrape/collector against Supabase, use the official docs:
+
+- Supabase Metrics API docs: `https://supabase.com/docs/guides/telemetry/metrics`
+
 ### 3) Verify the database is set up (prevents “schema cache” errors)
 
 If you see errors like:
@@ -88,6 +94,22 @@ Checklist:
 npm install
 npm run dev
 ```
+
+## Deploy (Vercel / Netlify)
+
+You only need to configure **two** environment variables in your hosting provider:
+- `NEXT_PUBLIC_SUPABASE_URL`
+- `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_DEFAULT_KEY`
+
+### Vercel
+- Import this repo into Vercel
+- Add the two env vars in **Project Settings → Environment Variables**
+- Deploy
+
+### Netlify
+- Create a new site from this repo
+- Add the two env vars in **Site configuration → Environment variables**
+- Deploy (Netlify will detect Next.js)
 
 ## Grafana dashboard files
 
