@@ -95,7 +95,7 @@ npm install
 npm run dev
 ```
 
-## Deploy (Vercel / Netlify)
+## Deploy (Vercel)
 
 You only need to configure **two** environment variables in your hosting provider:
 - `NEXT_PUBLIC_SUPABASE_URL`
@@ -108,12 +108,15 @@ You only need to configure **two** environment variables in your hosting provide
 
 ## Grafana dashboard files
 
-The dashboards live next to this app:
+Use the upstream Supabase Grafana dashboard JSON as the baseline:
 
-- `../metrics_core.json` (recommended)
-- `../metrics.json` (full / advanced)
+- Upstream dashboard JSON: `https://raw.githubusercontent.com/supabase/supabase-grafana/refs/heads/main/grafana/dashboard.json`
 
-Import the JSON into Grafana and select your Prometheus datasource + the variables:
+This repo also includes a **proposal** you can iterate on locally:
+
+- `./grafana/dashboard-proposal.json`
+
+Import the JSON into Grafana and select your Prometheus datasource + set variables like:
 - `project` (Supabase project ref label)
 - `supabase_identifier` (instance identifier label)
 
